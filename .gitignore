@@ -1,0 +1,32 @@
+.env
+__pycache__/
+*.db
+dashboard/node_modules/
+dashboard/.next/
+
+# Local credentials
+.env.*
+!.env.example
+*.pem
+*.key
+local.settings.json
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Dependencies and generated files
+node_modules/
+.next/
+out/
+.venv/
+venv/
+*.pyc
+*.log
+
+# Local backups
+theme-backup-*/
+OmniDesk-source-backup-*/
+

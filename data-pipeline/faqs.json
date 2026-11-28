@@ -1,0 +1,104 @@
+[
+  {
+    "id": "FAQ01",
+    "topic": "opening hours",
+    "question": "What time does the salon open?",
+    "answer": "We open daily from 10 AM to 8 PM."
+  },
+  {
+    "id": "FAQ02",
+    "topic": "haircut pricing",
+    "question": "How much is a haircut?",
+    "answer": "Haircuts start at ₹499."
+  },
+  {
+    "id": "FAQ03",
+    "topic": "hair spa",
+    "question": "How much is hair spa?",
+    "answer": "Hair spa starts at ₹999."
+  },
+  {
+    "id": "FAQ04",
+    "topic": "hair colouring",
+    "question": "What is the hair colouring price?",
+    "answer": "Hair colouring starts at ₹1499."
+  },
+  {
+    "id": "FAQ05",
+    "topic": "appointment process",
+    "question": "How do I book an appointment?",
+    "answer": "Contact the salon to book an appointment."
+  },
+  {
+    "id": "FAQ06",
+    "topic": "walk-ins",
+    "question": "Do you accept walk-ins?",
+    "answer": "Walk-ins are subject to availability."
+  },
+  {
+    "id": "FAQ07",
+    "topic": "payment methods",
+    "question": "Do you accept UPI?",
+    "answer": "We accept cash, cards and UPI."
+  },
+  {
+    "id": "FAQ08",
+    "topic": "cancellation",
+    "question": "What is your cancellation policy?",
+    "answer": "Please inform us 24 hours in advance."
+  },
+  {
+    "id": "FAQ09",
+    "topic": "bridal makeup",
+    "question": "How much is bridal makeup?",
+    "answer": "Bridal makeup starts at ₹7999."
+  },
+  {
+    "id": "FAQ10",
+    "topic": "parking",
+    "question": "Is parking available?",
+    "answer": "Complimentary parking is available."
+  },
+  {
+    "id": "FAQ11",
+    "topic": "facial services",
+    "question": "What is the facial price?",
+    "answer": "Facials start at ₹799."
+  },
+  {
+    "id": "FAQ12",
+    "topic": "discounts",
+    "question": "Is there a student discount?",
+    "answer": "Students receive 10% off with valid ID."
+  },
+  {
+    "id": "FAQ13",
+    "topic": "address",
+    "question": "What is your salon address?",
+    "answer": "Luxe Studio is located at Shop No. 12, Model Town, Patiala, Punjab."
+  },
+  {
+    "id": "FAQ14",
+    "topic": "greeting",
+    "question": "Hi",
+    "answer": "Hello! Welcome to Luxe Studio. How can we help you?"
+  },
+  {
+    "id": "FAQ15",
+    "topic": "thanks",
+    "question": "Thank you",
+    "answer": "You're welcome!"
+  },
+  {
+    "id": "FAQ16",
+    "topic": "Sunday hours",
+    "question": "Are you open on Sunday?",
+    "answer": "Yes, we are open on Sundays from 10 AM to 8 PM."
+  },
+  {
+    "id": "FAQ17",
+    "topic": "contact",
+    "question": "How can I contact you?",
+    "answer": "Please contact us through this support channel."
+  }
+]

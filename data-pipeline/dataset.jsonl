@@ -1,0 +1,183 @@
+{"text": "What time does the salon open?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ01", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: What time does the salon open?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ01", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! What time does the salon open?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ01", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! What time does the salon open?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ01", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. What time does the salon open?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ01", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: What time does the salon open?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ01", "channel": "instagram", "expected_route": "auto"}
+{"text": "How much is a haircut?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ02", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: How much is a haircut?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ02", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! How much is a haircut?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ02", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! How much is a haircut?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ02", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. How much is a haircut?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ02", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: How much is a haircut?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ02", "channel": "instagram", "expected_route": "auto"}
+{"text": "How much is hair spa?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ03", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: How much is hair spa?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ03", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! How much is hair spa?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ03", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! How much is hair spa?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ03", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. How much is hair spa?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ03", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: How much is hair spa?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ03", "channel": "instagram", "expected_route": "auto"}
+{"text": "What is the hair colouring price?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ04", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: What is the hair colouring price?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ04", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! What is the hair colouring price?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ04", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! What is the hair colouring price?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ04", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. What is the hair colouring price?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ04", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: What is the hair colouring price?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ04", "channel": "instagram", "expected_route": "auto"}
+{"text": "How do I book an appointment?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ05", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: How do I book an appointment?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ05", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! How do I book an appointment?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ05", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! How do I book an appointment?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ05", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. How do I book an appointment?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ05", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: How do I book an appointment?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ05", "channel": "instagram", "expected_route": "auto"}
+{"text": "Do you accept walk-ins?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ06", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: Do you accept walk-ins?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ06", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! Do you accept walk-ins?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ06", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! Do you accept walk-ins?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ06", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. Do you accept walk-ins?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ06", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: Do you accept walk-ins?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ06", "channel": "instagram", "expected_route": "auto"}
+{"text": "Do you accept UPI?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ07", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: Do you accept UPI?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ07", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! Do you accept UPI?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ07", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! Do you accept UPI?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ07", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. Do you accept UPI?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ07", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: Do you accept UPI?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ07", "channel": "instagram", "expected_route": "auto"}
+{"text": "What is your cancellation policy?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ08", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: What is your cancellation policy?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ08", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! What is your cancellation policy?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ08", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! What is your cancellation policy?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ08", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. What is your cancellation policy?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ08", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: What is your cancellation policy?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ08", "channel": "instagram", "expected_route": "auto"}
+{"text": "How much is bridal makeup?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ09", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: How much is bridal makeup?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ09", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! How much is bridal makeup?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ09", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! How much is bridal makeup?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ09", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. How much is bridal makeup?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ09", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: How much is bridal makeup?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ09", "channel": "instagram", "expected_route": "auto"}
+{"text": "Is parking available?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ10", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: Is parking available?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ10", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! Is parking available?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ10", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! Is parking available?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ10", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. Is parking available?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ10", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: Is parking available?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ10", "channel": "instagram", "expected_route": "auto"}
+{"text": "What is the facial price?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ11", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: What is the facial price?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ11", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! What is the facial price?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ11", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! What is the facial price?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ11", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. What is the facial price?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ11", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: What is the facial price?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ11", "channel": "instagram", "expected_route": "auto"}
+{"text": "Is there a student discount?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ12", "channel": "telegram", "expected_route": "auto"}
+{"text": "Please tell me: Is there a student discount?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ12", "channel": "whatsapp", "expected_route": "auto"}
+{"text": "Love your salon! Is there a student discount?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ12", "channel": "instagram", "expected_route": "auto"}
+{"text": "Thanks! Is there a student discount?", "intent": "faq", "sentiment": "positive", "faq_id": "FAQ12", "channel": "telegram", "expected_route": "auto"}
+{"text": "I am frustrated. Is there a student discount?", "intent": "faq", "sentiment": "negative", "faq_id": "FAQ12", "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Quick question: Is there a student discount?", "intent": "faq", "sentiment": "neutral", "faq_id": "FAQ12", "channel": "instagram", "expected_route": "auto"}
+{"text": "Book a haircut for tomorrow.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Reserve a haircut for me today.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "I need an appointment for haircut on Friday.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Your haircut service was terrible!", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "telegram", "expected_route": "alert"}
+{"text": "I hate the haircut I received.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Very disappointed with my haircut.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "instagram", "expected_route": "alert"}
+{"text": "Loved my haircut, thank you!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Amazing haircut today!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Excellent haircut, great work!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Book a facial for tomorrow.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Reserve a facial for me today.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "I need an appointment for facial on Friday.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Your facial service was terrible!", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "telegram", "expected_route": "alert"}
+{"text": "I hate the facial I received.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Very disappointed with my facial.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "instagram", "expected_route": "alert"}
+{"text": "Loved my facial, thank you!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Amazing facial today!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Excellent facial, great work!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Book a hair spa for tomorrow.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Reserve a hair spa for me today.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "I need an appointment for hair spa on Friday.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Your hair spa service was terrible!", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "telegram", "expected_route": "alert"}
+{"text": "I hate the hair spa I received.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Very disappointed with my hair spa.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "instagram", "expected_route": "alert"}
+{"text": "Loved my hair spa, thank you!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Amazing hair spa today!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Excellent hair spa, great work!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Book a makeup for tomorrow.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Reserve a makeup for me today.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "I need an appointment for makeup on Friday.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Your makeup service was terrible!", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "telegram", "expected_route": "alert"}
+{"text": "I hate the makeup I received.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Very disappointed with my makeup.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "instagram", "expected_route": "alert"}
+{"text": "Loved my makeup, thank you!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Amazing makeup today!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Excellent makeup, great work!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Book a colouring for tomorrow.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Reserve a colouring for me today.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "I need an appointment for colouring on Friday.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Your colouring service was terrible!", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "telegram", "expected_route": "alert"}
+{"text": "I hate the colouring I received.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Very disappointed with my colouring.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "instagram", "expected_route": "alert"}
+{"text": "Loved my colouring, thank you!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Amazing colouring today!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Excellent colouring, great work!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Book a trim for tomorrow.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Reserve a trim for me today.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "I need an appointment for trim on Friday.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Your trim service was terrible!", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "telegram", "expected_route": "alert"}
+{"text": "I hate the trim I received.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Very disappointed with my trim.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "instagram", "expected_route": "alert"}
+{"text": "Loved my trim, thank you!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Amazing trim today!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Excellent trim, great work!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Book a styling for tomorrow.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Reserve a styling for me today.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "I need an appointment for styling on Friday.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Your styling service was terrible!", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "telegram", "expected_route": "alert"}
+{"text": "I hate the styling I received.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Very disappointed with my styling.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "instagram", "expected_route": "alert"}
+{"text": "Loved my styling, thank you!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Amazing styling today!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Excellent styling, great work!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Book a manicure for tomorrow.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Reserve a manicure for me today.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "I need an appointment for manicure on Friday.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Your manicure service was terrible!", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "telegram", "expected_route": "alert"}
+{"text": "I hate the manicure I received.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Very disappointed with my manicure.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "instagram", "expected_route": "alert"}
+{"text": "Loved my manicure, thank you!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Amazing manicure today!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Excellent manicure, great work!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Book a pedicure for tomorrow.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Reserve a pedicure for me today.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "I need an appointment for pedicure on Friday.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Your pedicure service was terrible!", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "telegram", "expected_route": "alert"}
+{"text": "I hate the pedicure I received.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Very disappointed with my pedicure.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "instagram", "expected_route": "alert"}
+{"text": "Loved my pedicure, thank you!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Amazing pedicure today!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Excellent pedicure, great work!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Book a consultation for tomorrow.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Reserve a consultation for me today.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "I need an appointment for consultation on Friday.", "intent": "booking", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Your consultation service was terrible!", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "telegram", "expected_route": "alert"}
+{"text": "I hate the consultation I received.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "whatsapp", "expected_route": "alert"}
+{"text": "Very disappointed with my consultation.", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "instagram", "expected_route": "alert"}
+{"text": "Loved my consultation, thank you!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Amazing consultation today!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Excellent consultation, great work!", "intent": "other", "sentiment": "positive", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Hey, I need some help.", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Hello", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Can you help me?", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Anyone there?", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "I have a question", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Please contact me", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Hi there", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Good morning", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Just checking in", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Can we talk?", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Need information", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Are you there?", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Please respond", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "I need assistance", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Hello team", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "One question", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Message me", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "I am here", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "instagram", "expected_route": "queue"}
+{"text": "Checking something", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "telegram", "expected_route": "queue"}
+{"text": "Could you assist?", "intent": "other", "sentiment": "neutral", "faq_id": null, "channel": "whatsapp", "expected_route": "queue"}
+{"text": "Your service was terrible!", "intent": "complaint", "sentiment": "negative", "faq_id": null, "channel": "instagram", "expected_route": "alert"}
